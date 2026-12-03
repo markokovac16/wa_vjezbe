@@ -1,0 +1,8 @@
+[
+  { "id": 1, "ime": "Ivan", "prezime": "Horvat", "godine_staža": 25, "pozicija": "direktor" },
+  { "id": 2, "ime": "Ana", "prezime": "Kovačević", "godine_staža": 12, "pozicija": "voditelj" },
+  { "id": 3, "ime": "Marko", "prezime": "Babić", "godine_staža": 5, "pozicija": "programer" },
+  { "id": 4, "ime": "Petra", "prezime": "Marić", "godine_staža": 2, "pozicija": "programer" },
+  { "id": 5, "ime": "Luka", "prezime": "Jurić", "godine_staža": 8, "pozicija": "dizajner" },
+  { "id": 6, "ime": "Maja", "prezime": "Novak", "godine_staža": 15, "pozicija": "programer" }
+]
